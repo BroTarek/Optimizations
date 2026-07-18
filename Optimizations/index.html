@@ -387,7 +387,31 @@
                 <div class="image-wrapper">
                     <picture>
                         <source type="image/avifmm" srcset="compressed_img_one.avif">
-                        <source type="image/webp" srcset="compressed_img_two.webp">
+                        <source type="image/webmp" srcset="compressed_img_two.webp">
+                        <img src="img_test_resized.jpg" srcset="
+                        img_test_resized/800x200.jpg 800w
+                        img_test_resized/1600x400.jpg 1600w
+                        img_test_resized/3200x800.jpg 3200w " alt="Test image — classic JPEG sample">
+                    </picture>
+                    <div class="image-label">
+                        <span class="badge">AVIF</span>
+                        compressed · next-gen format
+                    </div>
+                </div>
+                <div class="image-meta">
+                    <span class="filename">compressed_img_one.avif</span>
+                    <span class="file-size">~ 48 KB</span>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <picture>
+                        <source type="image/avifmm" srcset="
+                        compressed_img_one.avif
+                        
+                        ">
+                        <source type="image/webmp" srcset="compressed_img_two.webp">
                         <img src="img_test.jpg" alt="Test image — classic JPEG sample">
                     </picture>
                     <div class="image-label">
@@ -401,20 +425,6 @@
                 </div>
             </div>
 
-            <!-- Card 2 -->
-            <!-- <div class="image-card">
-                <div class="image-wrapper">
-                    <img src="img_test.jpg" alt="Test image — classic JPEG sample">
-                    <div class="image-label">
-                        <span class="badge">JPEG</span>
-                        standard · widely compatible
-                    </div>
-                </div>
-                <div class="image-meta">
-                    <span class="filename">img_test.jpg</span>
-                    <span class="file-size">~ 124 KB</span>
-                </div>
-            </div> -->
 
         </div>
         <!-- end image-grid -->
